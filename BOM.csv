@@ -1,16 +1,14 @@
-# Bill of Materials (BOM)
-
-| Component | Description | Qty | Unit Price | Total | Vendor |
-|---|---|---:|---:|---:|---|
-| Raspberry Pi Pico H | Brain of the player | 1 | $7.97 | $7.97 | [Amazon](https://www.amazon.in/gp/product/B08WPNM7JB) |
-| AUTABLES 1.3" ST7789 TFT | Display | 1 | $5.20 | $5.20 | [Amazon](https://www.amazon.in/gp/product/B0HD7S7BBF) |
-| KY-040 Encoder | Click wheel | 1 | $2.12 | $2.12 | [Electronic Spices](https://www.amazon.in/gp/product/B0BHWCWJDR) |
-| Robocraze microSD Module | Music storage reader | 1 | $1.90 | $1.90 | [Robocraze](https://www.amazon.in/gp/product/B07H3VCVVN) |
-| MT3608 Boost Module | Battery voltage conversion | 1 | $1.05 | $1.05 | [ICSTORE](https://www.amazon.in/gp/product/B08LTLV74H) |
-| 802540 LiPo Battery | Power supply | 1 | $3.18 | $3.18 | [Amazon](https://www.amazon.in/gp/product/B0H6G3K347) |
-| TP4056 USB-C Charger (10-pack) | Battery charging | 1 | $3.03 | $3.03 | [Electronic Spices](https://www.amazon.in/gp/product/B0DK4VN6G2) |
-| 1N5819 Diodes (10-pack) | Reverse polarity protection | 1 | $1.86 | $1.86 | [JIVTH](https://www.amazon.in/gp/product/B0HDDG8J8J) |
-| SS12D00 Slide Switches (5-pack) | Power on/off | 1 | $0.63 | $0.63 | [Universal Hub](https://amazon.in/gp/product/B0H527XDHZ) |
-| 6x6 Tactile Buttons (10-pack) | Control buttons | 1 | $0.41 | $0.41 | [PALELECTROBUZZ](https://www.amazon.in/gp/product/B0HP5Z2R4Y) |
-| PCM5102 DAC | Audio output | 1 | $4.78 | $4.78 | [Hubtronics](https://hubtronics.in/pcm5102-i2s-digital-audio-dac-decoder-module) |
-| Custom PCB - JLCPCB | 5 custom PCBs (coupon applied) | 5 | $0.00 | $0.00 | JLCPCB |
+Item,Qty,Supplier,Cost/item,Total Cost,link
+"Raspberry Pi Pico H",1,Raspberry Pi Store,$7.97,$7.97,https://www.amazon.in/gp/product/B08WPNM7JB
+"AUTABLES 1.3"" ST7789 TFT",1,AUTABLES,$5.20,$5.20,https://www.amazon.in/gp/product/B0HD7S7BBF
+"KY-040 Rotary Encoder",1,Electronic Spices,$2.12,$2.12,https://www.amazon.in/gp/product/B0BHWCWJDR
+"Robocraze microSD Module",1,Robocraze,$1.90,$1.90,https://www.amazon.in/gp/product/B07H3VCVVN
+"MT3608 Boost Converter",1,ICSTORE,$1.05,$1.05,https://www.amazon.in/gp/product/B08LTLV74H
+"802540 LiPo Battery 800mAh",1,SP Electron,$3.18,$3.18,https://www.amazon.in/gp/product/B0H6G3K347
+"TP4056 USB-C Charger (10-pack)",1,Electronic Spices,$3.03,$3.03,https://www.amazon.in/gp/product/B0DK4VN6G2
+"1N5819 Schottky Diodes (10-pack)",1,JIVTH,$1.86,$1.86,https://www.amazon.in/gp/product/B0HDDG8J8J
+"SS12D00 Slide Switches (5-pack)",1,Universal Hub,$0.63,$0.63,https://amazon.in/gp/product/B0H527XDHZ
+"6x6 Tactile Buttons (10-pack)",1,PALELECTROBUZZ,$0.41,$0.41,https://www.amazon.in/gp/product/B0HP5Z2R4Y
+"PCM5102 DAC",1,Hubtronics,$4.78,$4.78,https://hubtronics.in/pcm5102-i2s-digital-audio-dac-decoder-module
+"Custom iPod PCB (JLCPCB, 5 boards)",5,JLCPCB,$0.00,$0.00,
+Estimated total shipping,1,,,$0.00,
