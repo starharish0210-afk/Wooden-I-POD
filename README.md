@@ -1,5 +1,12 @@
 # Wooden I-Pod
 # I-pod made of wood
+# How It Works
+
+The project is built around a Raspberry Pi Pico. The idea is to use a microSD card to store music, a PCM5102 DAC to handle audio output, and a display and buttons to interact with the player.
+
+The battery powers the circuit. A TP4056 module handles charging, while an MT3608 boost converter helps provide the required voltage.
+
+I also included a rotary encoder for navigation and a custom PCB to bring the different components together.
 
 This was a interesting project i had all the freedom i need, but there was something coming up i didnt see i got fever T^T for the whole week and i asked for extension
 so i could complete my project on time.
