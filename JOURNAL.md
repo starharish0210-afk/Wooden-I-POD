@@ -31,7 +31,7 @@ Nov 9 2026
 Project : I Pod
 
 Hey guys! i have planned to build a project which is like a small, compact iPod. i suffered from heavy fever past days, I always find i-pods cool, because it looks nice hehe. Today I completely researched for the building materials i figured out the things i need for the i-pod like we would need a 3.5 mm audio jack to put a headphones in, and hear musicc.
-
+ 
 The amazon didnt have few things so i made the hard decision buying it from a new website and it was fine no problem will come i guess T^T...
 
 now that i got the correct projects i can easily build  my schematics without confusion
@@ -71,9 +71,9 @@ Hey guys! Today i started and completed building my schematics. I thought this w
 
 i needed to connect many stuff to in the schematic it was exhausting with the fever i had and i was tired T^T
 
-I learnt something new which is PWR_FLAG, this iss a dummy source which will tell the electrical rules checker that there is a electricity going there, but in real it isnt, it was really helpful when i was struggling not knowing what to do
+I learnt something new which is PWR_FLAG, this iss a dummy source which will tell the electrical rules checker that there is a electricity going there, but in real it isnt, it was really helpful when i was struggling not knowing what to do 
 
-I always put neat boxs around each component, but this time i didnt i thought the wire running around my pico and diode would be disturbed. i missed putting that, it would be cool
+I always put neat boxs around each component, but this time i didnt i thought the wire running around my pico and diode would be disturbed. i missed putting that, it would be cool 
 
 ![Screenshot 2026-11-11 205448](https://halflife.hackclub-assets.com/sessions/HzkInCun342SuKkKb8kWzcXn8bcbIiK4/6f0ef4e7694b167b5f77150dc1f2ed4e77c1e44a14b25f1827fd58229f5af0e1.png)
 
@@ -94,7 +94,7 @@ Nov 13 2026
 
 Project: Wooden I Pod
 
-Hey guys! i planned to make the case out of wood and it would be really instead of making it in PLA, and yeah i chose wood because i hateee making CAD rawrrrr.
+Hey guys! i planned to make the case out of wood and it would be really instead of making it in PLA, and yeah i chose wood because i hateee making CAD rawrrrr. 
 
 I built my pcb and there was a lot of confusion in building this lol, first the sizes of the components, i had to look that up and because of im using just the connect pins, i really needed to make up space for my components or else everything will blow up! (just kidding), after getting the sizes i made boxes for the components and made the board, it was very hard T^T
 
@@ -127,7 +127,7 @@ Nov 9 2026
 
 Project : I Pod
 
-Hey guys! i made my silkscreen and it looking awesome, and wrote my code, i needed to download some new apps for pico and it was tiring as hailll. and im a complete noob in coding, i tired my best got some inspiration from older projects and i completed it with a nice set of silkscreen and code, i still need to add sutff in my code, its too bad T^T. and i added all the stuff in my github
+Hey guys! i made my silkscreen and it looking awesome, and wrote my code, i needed to download some new apps for pico and it was tiring as hailll. and im a complete noob in coding, i tired my best got some inspiration from older projects and i completed it with a nice set of silkscreen and code, i still need to add sutff in my code, its too bad T^T. and i added all the stuff in my github 
 
 I used the fabrication tool for JLCPCB manufacture
 

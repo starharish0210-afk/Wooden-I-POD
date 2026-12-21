@@ -1,14 +1,14 @@
 Item,Qty,Supplier,Cost/item,Total Cost,link
-"Raspberry Pi Pico H",1,Raspberry Pi Store,$7.97,$7.97,https://www.amazon.in/gp/product/B08WPNM7JB
-"AUTABLES 1.3"" ST7789 TFT",1,AUTABLES,$5.20,$5.20,https://www.amazon.in/gp/product/B0HD7S7BBF
-"KY-040 Rotary Encoder",1,Electronic Spices,$2.12,$2.12,https://www.amazon.in/gp/product/B0BHWCWJDR
-"Robocraze microSD Module",1,Robocraze,$1.90,$1.90,https://www.amazon.in/gp/product/B07H3VCVVN
-"MT3608 Boost Converter",1,ICSTORE,$1.05,$1.05,https://www.amazon.in/gp/product/B08LTLV74H
-"802540 LiPo Battery 800mAh",1,SP Electron,$3.18,$3.18,https://www.amazon.in/gp/product/B0H6G3K347
-"TP4056 USB-C Charger (10-pack)",1,Electronic Spices,$3.03,$3.03,https://www.amazon.in/gp/product/B0DK4VN6G2
-"1N5819 Schottky Diodes (10-pack)",1,JIVTH,$1.86,$1.86,https://www.amazon.in/gp/product/B0HDDG8J8J
-"SS12D00 Slide Switches (5-pack)",1,Universal Hub,$0.63,$0.63,https://amazon.in/gp/product/B0H527XDHZ
-"6x6 Tactile Buttons (10-pack)",1,PALELECTROBUZZ,$0.41,$0.41,https://www.amazon.in/gp/product/B0HP5Z2R4Y
-"PCM5102 DAC",1,Hubtronics,$4.78,$4.78,https://hubtronics.in/pcm5102-i2s-digital-audio-dac-decoder-module
-"Custom iPod PCB (JLCPCB, 5 boards)",5,JLCPCB,$0.00,$0.00,
+Raspberry Pi Pico H,1,Raspberry Pi Store,$7.97,$7.97,https://www.amazon.in/gp/product/B08WPNM7JB/ref=ewc_pr_img_10?smid=AJ6SIZC8YQDZX&th=1
+"AUTABLES 1.3"" ST7789 TFT",1,AUTABLES,$5.20,$5.20,https://www.amazon.in/gp/product/B0HD7S7BBF/ref=ewc_pr_img_9?smid=A1DYT48Q92ZGUJ&psc=1
+KY-040 encoder,1,Electronic Spices,$2.12,$2.12,https://www.amazon.in/gp/product/B0BHWCWJDR/ref=ewc_pr_img_7?smid=AJ6SIZC8YQDZX&psc=1
+Robocraze microSD module,1,Robocraze,$1.90,$1.90,https://www.amazon.in/gp/product/B07H3VCVVN/ref=ewc_pr_img_8?smid=AJ6SIZC8YQDZX&psc=1
+MT3608 boost module,1,ICSTORE,$1.05,$1.05,https://www.amazon.in/gp/product/B08LTLV74H/ref=ewc_pr_img_1?smid=A1NLDJ5ZLJKKSQ&psc=1
+802540 LiPo battery,1,(SP Electron,$3.18,$3.18,https://www.amazon.in/gp/product/B0H6G3K347/ref=ewc_pr_img_5?smid=A3C7Z4RVM9A3G1&psc=1
+TP4056 USB-C charger (10-pack),1,Electronic Spices,$3.03,$3.03,https://www.amazon.in/gp/product/B0DK4VN6G2/ref=ewc_pr_img_4?smid=AJ6SIZC8YQDZX&th=1
+1N5819 diodes (10-pack),1,JIVTH,$1.86,$1.86,https://www.amazon.in/gp/product/B0HDDG8J8J/ref=ewc_pr_img_2?smid=A31S66SMNGFXRB&psc=1
+SS12D00 slide switches,1,Universal Hub,$0.63,$0.63,https://amazon.in/gp/product/B0H527XDHZ/ref=ewc_pr_img_3?smid=A366YFPXO3CTI5&psc=1
+6x6 tactile buttons (10-pack),1,PALELECTROBUZZ,$0.41,$0.41,https://www.amazon.in/gp/product/B0HP5Z2R4Y/ref=ewc_pr_img_6?smid=A3E6CT2RTQBDOY&psc=1
+PCM5102 DAC,1,Hubtronics,$4.78,$4.78,https://hubtronics.in/pcm5102-i2s-digital-audio-dac-decoder-module
+pcb,1,jlcjcb,$0.01,$0.01,https://cart.jlcpcb.com/shopcart/cart/
 Estimated total shipping,1,,,$0.00,
