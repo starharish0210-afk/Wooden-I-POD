@@ -6,6 +6,14 @@ so i could complete my project on time.
 
 I started from adding items to cart which will make it 10X easier to make the pcb, because we will know the measurement for the components 
 
+but it was pretty hard for me because, i had to find a TP4056 charger module which i could actually use.
+everything went fine until the pcb board, i couldnt fit everything inside my 100x100 board so i had to increase the size which will increase the price when buying...
+i couldnt manage to bring everything down to 30 dollors so i struggled a lot but at last i got a coupon which will give me discount for 20 dollors which meanss ill get my pcb for free!!!
+
+I learnt how a double sided pcb works and pwr_flags they were cool to use! i learnt how a boost converter and a charger module connect with battery and works 
+
+my favorite part was the silk art each time i feel like im improving a lot in everything im proud of myself
+
 <img width="1910" height="1025" alt="Screenshot 2026-11-14 174433" src="https://github.com/user-attachments/assets/bd8332ec-6402-4dc1-ba40-36926a61ea5e" />
 <img width="1920" height="1031" alt="Screenshot 2026-11-11 205448" src="https://github.com/user-attachments/assets/8252304b-3cb8-4cd7-813d-ec724678c92a" />
 <img width="1920" height="872" alt="Screenshot 2026-11-15 070503" src="https://github.com/user-attachments/assets/aad199ee-78cb-46d7-94fb-da93cfaac898" />
